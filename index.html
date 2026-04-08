@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO DRINKEE • Hydrate Like Gen Z</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cart Drawer Overlay -->
+    <div class="cart-overlay"></div>
+    
+    <!-- Cart Drawer -->
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-bag"></i> Your Cart</h2>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount">Rs. 0</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout →</button>
+        </div>
+        <div class="empty-cart-message">
+            <i class="fas fa-shopping-cart"></i>
+            <p>Cart empty hai... Add some GO DRINKEE! 🧃</p>
+        </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">GO <span class="logo-highlight">DRINKEE</span></span>
+                <span class="logo-badge">⚡</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-home">Home</a></li>
+                <li><a href="#" class="nav-products">Flavors</a></li>
+                <li><a href="#" class="nav-checkout">Checkout</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-icon-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="nav-cta">Order Karo 🛒</button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#" class="mobile-home">Home</a></li>
+            <li><a href="#" class="mobile-products">Flavors</a></li>
+            <li><a href="#" class="mobile-checkout">Checkout</a></li>
+        </ul>
+    </div>
+
+    <!-- ==================== HOME PAGE ==================== -->
+    <div class="page home-page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-blob blob-1"></div>
+            <div class="hero-blob blob-2"></div>
+            <div class="hero-blob blob-3"></div>
+            <div class="hero-content">
+                <div>
+                    <div class="hero-badge-group">
+                        <span class="hero-badge">⚡ Electrolytes</span>
+                        <span class="hero-badge">🚫 Sugar-Free</span>
+                        <span class="hero-badge">🌱 Gluten-Free</span>
+                        <span class="hero-badge">💪 5x Hydration</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Hydrate Like a</span>
+                        <span class="title-highlight">GEN Z</span>
+                    </h1>
+                    <p class="hero-subtext">
+                        Bhai hydration ka scene change karo! GO DRINKEE leke aaya hai next-level energy ✨<br>
+                        Zero sugar, full power, aur taste jo bole toh ekdum fire 🔥
+                    </p>
+                    <div class="hero-cta-group">
+                        <button class="btn-primary go-to-products">Flavors Dekho 🧃</button>
+                        <button class="btn-secondary">Kyun GO DRINKEE? 🤔</button>
+                    </div>
+                </div>
+                <div class="hero-floating-can">
+                    <div class="can-wrapper">
+                        <div class="can green-can floating"></div>
+                        <div class="can red-can floating-delayed"></div>
+                        <div class="can yellow-can floating-more"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Ticker -->
+        <div class="ticker-wrapper">
+            <div class="ticker">
+                <div class="ticker-track">
+                    <span>0g Sugar 🚫</span><span class="ticker-dot">•</span>
+                    <span>5x Electrolytes ⚡</span><span class="ticker-dot">•</span>
+                    <span>Instant Energy 💪</span><span class="ticker-dot">•</span>
+                    <span>Gluten Free 🌱</span><span class="ticker-dot">•</span>
+                    <span>Vegan Friendly 🌿</span><span class="ticker-dot">•</span>
+                    <span>0g Sugar 🚫</span><span class="ticker-dot">•</span>
+                    <span>5x Electrolytes ⚡</span><span class="ticker-dot">•</span>
+                    <span>Instant Energy 💪</span><span class="ticker-dot">•</span>
+                    <span>Gluten Free 🌱</span><span class="ticker-dot">•</span>
+                    <span>Vegan Friendly 🌿</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid Section -->
+        <section class="products-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our <span class="gradient-text">Flavors</span></h2>
+                    <p class="section-subtitle">Pick your vibe, sip the energy 🔋</p>
+                </div>
+                <div class="products-grid">
+                    <!-- Green Flavor Card -->
+                    <div class="product-card" data-flavor="green">
+                        <div class="product-glow"></div>
+                        <div class="product-image-wrapper">
+                            <div class="product-can green-can-card"></div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="flavor-name">Tropical <span>Breeze</span></h3>
+                            <p class="flavor-tagline">Feel the island vibes 🌴</p>
+                            <div class="product-badges">
+                                <span>⚡ Energy Boost</span>
+                                <span>🍍 Natural Flavor</span>
+                            </div>
+                            <div class="product-price">Rs. 299 <span>/ sachet</span></div>
+                            <button class="product-btn view-product" data-flavor="green">View Product →</button>
+                        </div>
+                    </div>
+
+                    <!-- Red Flavor Card -->
+                    <div class="product-card" data-flavor="red">
+                        <div class="product-glow"></div>
+                        <div class="product-image-wrapper">
+                            <div class="product-can red-can-card"></div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="flavor-name">Berry <span>Blast</span></h3>
+                            <p class="flavor-tagline">Bold & refreshing 🍓</p>
+                            <div class="product-badges">
+                                <span>💪 Performance</span>
+                                <span>🫐 Antioxidants</span>
+                            </div>
+                            <div class="product-price">Rs. 299 <span>/ sachet</span></div>
+                            <button class="product-btn view-product" data-flavor="red">View Product →</button>
+                        </div>
+                    </div>
+
+                    <!-- Yellow Flavor Card -->
+                    <div class="product-card" data-flavor="yellow">
+                        <div class="product-glow"></div>
+                        <div class="product-image-wrapper">
+                            <div class="product-can yellow-can-card"></div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="flavor-name">Citrus <span>Zing</span></h3>
+                            <p class="flavor-tagline">Tangy lemon punch 🍋</p>
+                            <div class="product-badges">
+                                <span>☀️ Daily Hydration</span>
+                                <span>🍊 Vitamin C</span>
+                            </div>
+                            <div class="product-price">Rs. 299 <span>/ sachet</span></div>
+                            <button class="product-btn view-product" data-flavor="yellow">View Product →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Section -->
+        <section class="why-us-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why <span class="gradient-text">GO DRINKEE?</span></h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">💧</div>
+                        <h3>3x Hydration</h3>
+                        <p>Advanced electrolyte formula that hydrates faster than water alone</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Instant Energy</h3>
+                        <p>Natural energy boost without the crash. Stay sharp all day</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">🚫</div>
+                        <h3>Zero Sugar</h3>
+                        <p>All the flavor, none of the sugar. Keto & diabetic friendly</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">📦</div>
+                        <h3>On-The-Go</h3>
+                        <p>Just tear, pour, and shake. Perfect for your active lifestyle</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                </div>
+                <div class="steps-container">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <div class="step-content reveal">
+                            <div class="step-icon">📦</div>
+                            <h4>Open Sachet</h4>
+                            <p>Tear open your favorite flavor sachet</p>
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <div class="step-content reveal">
+                            <div class="step-icon">💧</div>
+                            <h4>Mix in Water</h4>
+                            <p>Pour into 500ml water bottle & shake</p>
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <div class="step-content reveal">
+                            <div class="step-icon">🧃</div>
+                            <h4>Drink & Feel</h4>
+                            <p>Enjoy instant hydration & energy boost</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What Our <span class="gradient-text">Squad Says</span></h2>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card reveal">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"Bhai yeh drink game changer hai! Gym mein energy next level 🔥"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">R</div>
+                            <div class="reviewer-info">
+                                <h5>Rahul K.</h5>
+                                <span>Mumbai</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"Finally a hydration drink jo actually tasty hai aur sugar-free bhi! 🧃"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">P</div>
+                            <div class="reviewer-info">
+                                <h5>Priya S.</h5>
+                                <span>Delhi</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"Berry Blast is my new obsession. Office mein everyone asks for it! 💜"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">A</div>
+                            <div class="reviewer-info">
+                                <h5>Ankit M.</h5>
+                                <span>Bangalore</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"Travel essential hai ab yeh. No more sugary drinks! 🌴"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">N</div>
+                            <div class="reviewer-info">
+                                <h5>Neha R.</h5>
+                                <span>Pune</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Got <span class="gradient-text">Questions?</span></h2>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>Kitni baar pee sakte hain?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Din mein 2-3 sachets recommended hai. Workout ke time, office mein, ya jab bhi energy chahiye!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>Isme sugar hai kya?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Bilkul zero sugar! Hum natural sweeteners use karte hain jo diabetic-friendly bhi hai.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>Delivery kitne din mein hogi?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Metro cities mein 2-3 days, baaki jagah 4-5 working days. Free shipping on orders above Rs. 999!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>Return policy kya hai?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>7-day easy returns agar product damaged ho. 100% satisfaction guaranteed! 🤝</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-blob"></div>
+            <div class="cta-content reveal">
+                <h2>Ready to Level Up Your Hydration? ⚡</h2>
+                <p>Join thousands of Gen Z already vibing with GO DRINKEE</p>
+                <button class="btn-primary cta-btn go-to-products">Order Your Pack Now 🛒</button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">GO <span class="logo-highlight">DRINKEE</span></span>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-home">Home</a>
+                    <a href="#" class="footer-products">Flavors</a>
+                    <a href="#" class="footer-checkout">Checkout</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 GO DRINKEE. Hydrate Different. 💧</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ==================== PRODUCT DETAIL PAGE ==================== -->
+    <div class="page product-detail-page">
+        <button class="back-btn back-to-home"><i class="fas fa-arrow-left"></i> Back to Home</button>
+        <div class="product-detail-container">
+            <div class="product-detail-image">
+                <div class="detail-can-wrapper">
+                    <div class="detail-can green-detail-can floating"></div>
+                </div>
+            </div>
+            <div class="product-detail-info">
+                <div class="detail-flavor-badge">🔥 Best Seller</div>
+                <h2 class="detail-flavor-name">Tropical <span>Breeze</span></h2>
+                <p class="detail-flavor-desc">Escape to paradise with this refreshing tropical blend. Pineapple and coconut notes that'll make you feel like you're on vacation.</p>
+                
+                <div class="detail-benefits">
+                    <span class="benefit-tag">⚡ 5x Electrolytes</span>
+                    <span class="benefit-tag">🚫 Zero Sugar</span>
+                    <span class="benefit-tag">🌱 Vegan</span>
+                    <span class="benefit-tag">🍍 Natural Flavor</span>
+                </div>
+
+                <div class="package-selector">
+                    <h4>Select Package:</h4>
+                    <div class="package-options">
+                        <div class="package-option active" data-package="single" data-price="299">
+                            <span class="package-name">Single Sachet</span>
+                            <span class="package-price">Rs. 299</span>
+                        </div>
+                        <div class="package-option" data-package="bundle" data-price="799">
+                            <span class="package-name">Bundle (3 Sachets)</span>
+                            <span class="package-price">Rs. 799</span>
+                            <span class="package-save">Save 11%</span>
+                        </div>
+                        <div class="package-option" data-package="pack" data-price="1499">
+                            <span class="package-name">Mega Pack (6 Sachets)</span>
+                            <span class="package-price">Rs. 1499</span>
+                            <span class="package-save">Save 16%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quantity-selector">
+                    <h4>Quantity:</h4>
+                    <div class="quantity-controls">
+                        <button class="qty-btn minus">−</button>
+                        <input type="number" class="qty-input" value="1" min="1" max="10" readonly>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+
+                <div class="detail-price">
+                    <span class="current-price">Rs. 299</span>
+                </div>
+
+                <div class="detail-actions">
+                    <button class="add-to-cart-btn" data-flavor="green" data-name="Tropical Breeze">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                    <button class="buy-now-btn go-to-checkout">Buy Now ⚡</button>
+                </div>
+
+                <div class="product-tabs">
+                    <div class="tab-headers">
+                        <button class="tab-btn active" data-tab="desc">Description</button>
+                        <button class="tab-btn" data-tab="ingredients">Ingredients</button>
+                        <button class="tab-btn" data-tab="nutrition">Nutrition</button>
+                    </div>
+                    <div class="tab-content active" id="desc">
+                        <p>GO DRINKEE Tropical Breeze is your perfect hydration companion. Whether you're hitting the gym, grinding at work, or just need a refreshing pick-me-up, this electrolyte-packed drink has got your back.</p>
+                    </div>
+                    <div class="tab-content" id="ingredients">
+                        <p>Electrolyte Blend (Sodium, Potassium, Magnesium), Natural Flavors, Citric Acid, Stevia Extract, Coconut Water Powder, Pink Himalayan Salt.</p>
+                    </div>
+                    <div class="tab-content" id="nutrition">
+                        <table class="nutrition-table">
+                            <tr><td>Calories</td><td>5 kcal</td></tr>
+                            <tr><td>Sugar</td><td>0g</td></tr>
+                            <tr><td>Sodium</td><td>250mg</td></tr>
+                            <tr><td>Potassium</td><td>200mg</td></tr>
+                            <tr><td>Magnesium</td><td>50mg</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CHECKOUT PAGE ==================== -->
+    <div class="page checkout-page">
+        <button class="back-btn back-to-home"><i class="fas fa-arrow-left"></i> Back to Home</button>
+        <div class="checkout-container">
+            <div class="checkout-form-section">
+                <h2>Checkout <span class="gradient-text">• Almost There!</span></h2>
+                
+                <div class="checkout-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-items">
+                        <!-- Cart items will appear here -->
+                    </div>
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <span class="checkout-total-amount">Rs. 0</span>
+                    </div>
+                </div>
+
+                <form class="checkout-form" id="checkoutForm">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Delivery Address *</label>
+                        <textarea id="address" placeholder="Enter complete address" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="place-order-btn">
+                        <i class="fas fa-check"></i> Place Order
+                    </button>
+                </form>
+
+                <div class="whatsapp-order">
+                    <p>Ya order karo directly WhatsApp pe:</p>
+                    <a href="#" class="whatsapp-btn" id="whatsappOrder">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
